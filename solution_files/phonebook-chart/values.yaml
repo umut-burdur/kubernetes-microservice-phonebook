@@ -1,0 +1,2 @@
+webserver_image: umutburdur/webserver
+resultserver_image: umutburdur/resultserver
